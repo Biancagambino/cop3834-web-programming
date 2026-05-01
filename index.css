@@ -1,0 +1,585 @@
+.body2 {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #A3D9C9;
+    color: #125E66;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  
+main {
+    flex: 1;
+  }
+  
+.paragraph {
+    line-height: 1.6;
+    margin: 20px auto;
+    max-width: 800px;
+    color: #125E66;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: 15px;
+}
+
+.links {
+    color: #125E66;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.links:visited {
+    color: #5FB3B3;
+}
+
+.links:hover {
+    color: #125E66;
+    text-decoration: none;
+}
+
+.links:active {
+    color: #3A7F7F;
+}
+
+.links:focus {
+    color: #2E8B8B;
+}
+
+/* my header styles */
+.header-container {
+    background-color: #5FB3B3;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-item:nth-of-type(1) {
+    flex-direction: column;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+.header-item:nth-of-type(2) {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* logo image */
+.logo {
+    max-width: 300px;
+    width: 100%;
+    height: auto;
+}
+
+/* my navigation bar buttons */
+.navbar-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.navbar {
+    background-color: #125E66;
+    color: #EAF7F3;
+    padding: 10px 20px;
+    margin: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.navbar:active {
+    color: #5FB3B3; 
+}
+
+.navbar:hover {
+    background-color: #2E8B8B;
+}
+
+#about, #impact, #resources, #informed, #home {
+    background-color: #5FB3B3;
+    padding: 10px;
+    border-radius: 5px;
+    color: #EAF7F3;
+    margin: 20px auto;
+    max-width: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* row images */
+.row img {
+    width: 110%;        
+    height: auto;       
+    max-width: 1000px;  
+    display: block;     
+    margin: 0 auto;    
+  }
+
+/* goal images */
+.goals {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 30px auto;
+    max-width: 1000px;
+    align-items: center;
+}
+
+.goals a img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.goals a img:hover {
+    transform: scale(1.05);
+}
+
+.goals a {
+    text-align: center;
+    text-decoration: none;
+    color: #125E66;
+    width: 200px;
+  }
+  
+
+/* page banners */
+.highlights {
+    background-color: #125E66;
+    padding: 10px;
+    border-radius: 5px;
+    color: #EAF7F3;
+    margin: 20px auto;
+    max-width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* links */
+.link-container {
+    margin: 20px auto;
+    max-width: 800px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-title {
+    font-size: 14px;
+    font-weight: bold;
+    color: #2E8B8B;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.link-title:hover {
+    color: #125E66;
+    text-decoration: underline;
+}
+
+.link-description {
+    font-size: 13px;
+    color: #125E66;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+ul {
+    list-style-position: inside;
+    padding-left: 0;
+    text-align: center;
+}
+
+/* bottom of page */
+.footer {
+    margin-top: auto;
+    width: 100%;
+    background-color: #125E66;
+    color: #EAF7F3;
+    padding: 10px 0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: #B5E3DC;
+    font-size: 14px;
+    transition: color 0.3s ease-in-out;
+}
+
+.footer-link:hover {
+    color: #2E8B8B;
+}
+
+/* customize dark mode theme */
+body.body2.dark-mode {
+    background-color: #0a383d;
+    color: #EAF7F3;
+  }
+  
+body.body2.dark-mode .petition-container  {
+    background-color: #88aeb2;
+    color: #EAF7F3;
+    border: 3px solid white;
+  }
+
+body.body2.dark-mode .petition-container label,
+body.body2.dark-mode .petition-container input,
+body.body2.dark-mode .petition-container button {
+    color: #ffffff;
+    background-color: #2b4e51;
+    border: 1px solid #ffffff;
+    padding: 8px;
+    font-size: 14px;
+  }
+  
+  /* DARK MODE: Input placeholders */
+body.body2.dark-mode .petition-container input::placeholder {
+    color: #d0e9e7;
+  }
+  
+  /* DARK MODE: Button hover */
+body.body2.dark-mode button#sign-now-button:hover {
+    background-color: #3f7c80;
+  }
+
+  body.dark-mode input[type="text"],
+  body.dark-mode input[type="email"] {
+    background-color: #2b4e51;
+    color: #EAF7F3;
+    border: 1px solid #EAF7F3;
+  }
+  
+  body.dark-mode input::placeholder {
+    color: #d0e9e7;
+  }
+  
+  body.dark-mode label {
+    color: #EAF7F3;
+  }  
+  
+/* toggle animation button */
+#scroll-toggle.active {
+    background-color: #2E8B8B;
+    color: #EAF7F3; /* Optional: Match your theme */
+  }
+  
+/* petition form */
+.petition-container {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 20px;
+    padding: 20px;
+    background: #EAF7F3; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+    /* left side */
+.petition-stance {
+    flex: 1;
+    padding-right: 10px;
+    text-align: left;
+}
+
+    /* right side */
+.signatures ul {
+    list-style-type: disc;     
+    padding-left: 20px;         
+    margin-top: 10px;
+    text-align: center;
+}
+.signatures li {
+    margin-bottom: 8px;         
+    font-size: 14px;
+    line-height: 1.4;
+    text-align:left;
+}
+
+    /* the form underneath */
+#sign-petition {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 15px;
+    flex-wrap: wrap; 
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 150px;
+}
+
+.form-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 8px;
+    font-size: 14px;
+    width: 100%;
+    box-sizing: border-box;
+    color: #125E66; /* Ensure text is visible */
+    background-color: #fff; /* Especially important for dark mode */
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+button#sign-now-button {
+    padding: 8px 16px;
+    font-size: 14px;
+    margin-top: 22px;
+    white-space: nowrap;
+}
+
+#sign-petition {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    margin-bottom: 60px;
+}
+
+#sign-petition {
+    margin-bottom: 150px; /* Adds breathing room */
+  }
+
+  
+/* scrolling animation */
+.revealable {
+    position: relative;
+    transform: translateY(150px);   
+    opacity: 0;                     
+    transition: all 2s ease;       
+  }
+  
+.revealable.active {
+    transform: translateY(0);       
+    opacity: 1;                     
+  }
+
+/* modal */
+.modal {
+    display: none; /* hides the modal from view by default*/
+    position: fixed; /* keeps the modal in one place */
+    z-index: 2; /* positions the modal on top of all other elements on the screen */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    background-color: rgba(0,0,0,0.4); /* 40% opacity black - other elements can still be seen */
+    flex-direction: column; /* these flexbox rules center the content on the screen */
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* box that contains all the content and images */
+.modal-content {
+    background-color: lightsteelblue; /* update the colors and font sizes as you like */
+    color: black;
+    text-align: center;
+    font-size: 3rem;
+    display: flex; /* adds flexbox to center all items */
+    justify-content: center;
+    align-items: center;
+  }
+  
+#thanks-modal-content {
+    width: 20rem; /* sets a default width for the text container */
+  }
+  
+#modal-text-container {
+    display: flex; /* adds flexbox to center the text and buttons (stretch feature) */
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  /* spin animation */
+@keyframes spinOnce {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+}
+  
+.modal-content img {
+    animation: spinOnce 1s ease-in-out;
+}
+  
+/* modal button */
+.modal-btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #125E66;
+    color: #EAF7F3;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+.modal-btn:hover {
+    background-color: #2E8B8B;
+  }
+  
+/* Globe Animation */
+body {
+    margin: 0;
+    font-family: sans-serif;
+  }
+  
+  section {
+    padding: 80px 20px;
+    text-align: center;
+  }
+  
+  /* Intro and after-content sections */
+  .intro, .content {
+    min-height: 70vh;
+    background: #f1f1f1;
+  }
+  
+  /* Globe section */
+.globe-section {
+    position: relative;
+    height: 800vh; /* Total scroll space — adjust based on frame count */
+    background: 
+        url('texture.webp'),
+        linear-gradient(to bottom, #125E66, #2E8B8B); 
+    background-size: cover;
+    background-repeat: repeat; 
+    background-position: center;
+    background-blend-mode: overlay;
+  }
+  
+.scroll-wrapper {
+    position: sticky;
+    top: 0;
+    height: 90vh; /* Locks to the viewport */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+.globe-container {
+    width: 400px;
+    height: auto;
+    position: relative;
+  }
+  
+.globe-frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;      
+    transition: opacity 0.4s ease;
+    z-index: 1; /* globe images underneath text */
+  }
+  
+#globe-next {
+    opacity: 0;
+    z-index: 1;
+  }
+  
+#globe-current {
+    z-index: 2;
+  }
+  
+.frame-text {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 1rem;
+    width: 80%;
+    max-width: 500px;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    pointer-events: none;
+    z-index: 3; /* HIGHER than the globe */
+    background: rgba(0, 0, 0, 0.4); /* Optional: slight background for readability */
+    padding: 1rem;
+    border-radius: 8px;
+  }
+  
+.frame-text.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  
+.links {
+    color: #a3d9ff;
+    text-decoration: underline;
+    font-size: 0.85rem;
+  }
+  
+.scroll-cue {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #cce7ff;
+    font-size: 0.9rem;
+    opacity: 0.7;
+    animation: bounce 1.5s infinite;
+    z-index: 2;
+  }
+  
+  /* Bounce animation */
+@keyframes bounce {
+    0%, 100% {
+      transform: translateX(-50%) translateY(0);
+    }
+    50% {
+      transform: translateX(-50%) translateY(5px);
+    }
+  }
